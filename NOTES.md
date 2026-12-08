@@ -1,0 +1,8 @@
+- Fresher parsing used the last range number, so 0-2 and 1-3 incorrectly became 2 and 3.
+- City aliases and deduplication compared raw strings, causing case and alias variants to leak through.
+- Fixed min_years to use the first number and normalized cities case-insensitively.
+- Added case-insensitive, alias-aware deduplication keyed by company, title, and city.
+- Added search filtering and newest-first sorting in jobfeed/feed.py.
+- Exposed the Flask GET /jobs endpoint with city and q parameters.
+- Built a responsive static frontend with city and role filters.
+- Kept JSON fallback in the frontend so the page can work as a static demo.
