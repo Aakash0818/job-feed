@@ -85,3 +85,9 @@ searchEl.addEventListener('input', () => {
 cityEl.addEventListener('change', fetchJobs);
 
 fetchJobs();
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href*="jobs.example.com"]');
+  if (!link) return;
+  event.preventDefault();
+  alert("This is a sample listing, so there is no real application page.");
+});
