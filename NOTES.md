@@ -6,3 +6,5 @@
 - Exposed the Flask GET /jobs endpoint with city and q parameters.
 - Built a responsive static frontend with city and role filters.
 - Kept JSON fallback in the frontend so the page can work as a static demo.
+- Threw away: duplicate posts (first copy kept) and, in the fresher feed, jobs needing over 1 year or with no readable experience.
+- Limits: job links are samples (page shows a notice); "6 months" would be read as 6 years.
